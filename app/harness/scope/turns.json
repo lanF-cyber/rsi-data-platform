@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dev86_turn1",
+    "user": "Which countries have the largest number of recorded languages? List the names of all countries tied for the most."
+  },
+  {
+    "id": "dev86_turn2",
+    "user": "How many languages are spoken in Canada?"
+  },
+  {
+    "id": "dev86_turn3",
+    "user": "What are the names of those languages?"
+  },
+  {
+    "id": "dev86_turn4",
+    "user": "How many countries is Chinese spoken in?"
+  },
+  {
+    "id": "dev86_turn5",
+    "user": "Which countries are in North America?"
+  },
+  {
+    "id": "dev86_turn6",
+    "user": "What are the official languages of these countries?"
+  }
+]

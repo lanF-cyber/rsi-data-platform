@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RSI 数据平台前端 · CoSQL 多轮查询
 
-## Getting Started
+陈嘉龙，第四周 4.2。用这三个页面可以检查同一句续问怎样因引用不同前文而查出不同的表，也可以将旧版与 v3 的交付放在一起核对。[个人后端](https://github.com/lanF-cyber/rsi-data-spring-boot) · [研究报告与 14 道逐题对照](https://github.com/lanF-cyber/data-agent-research/tree/main/weeks/week-04/reference-resolution)
 
-First, run the development server:
+## 启动
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Windows x64 需 PowerShell 7.4+、Git、Python 3.10+ 和 Node.js 24。将课程提供的 `settings.xml`、`0.1.2.zip` 放在同一目录。在前端仓库的上一级目录执行以下命令，让前后端并排存放。
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+~~~powershell
+git clone https://github.com/lanF-cyber/rsi-data-spring-boot.git
+cd rsi-data-spring-boot
+./scripts/prepare.ps1 -Materials "D:/course/materials"
+./scripts/start.ps1
+~~~
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+准备脚本会识别已有个人前端，缺少时自动克隆，按课程版本构建 `@horsecoder/visual-core`，并构建课程后端。服务启动后打开[实验台](http://127.0.0.1:3000/harness)。停止本次启动的服务用 `./scripts/start.ps1 -Stop`。[模型密钥设置、端口与日志](https://github.com/lanF-cyber/rsi-data-spring-boot#启动完整平台)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 从两道题看画布
 
-## Learn More
+1. 在[版本对照](http://127.0.0.1:3000/harness/versions)选 `dev235`、v3 和“原库复跑”。第一问按出发机场 AHD 得到 10 个航班号，续问“这些航班号属于哪些航司”得到 8 家。切到旧版可以看到同样两问都交了空表。每轮展示用户原话、执行 SQL、完整行数和表预览。
+2. 在[多轮选源](http://127.0.0.1:3000/harness/scope)选“第 6 轮 · 这些国家的官方语言”，第 5 轮交付保留三国错答。“完整历史加范围提醒”复跑得到 4 行，“手工选择历史”把 `these countries` 接到第 5 轮原问的北美集合，得到 35 行。点击“查看完整交付表”可查每一行。若改问“刚才列出的三个国家”，选择“展示的行”后得到 4 行。
+3. 在[存值核验](http://127.0.0.1:3000/harness)切换 `lookup_value` 节点，查看“联合航空有哪些始发机场”实际执行的试查与交付。
 
-To learn more about Next.js, take a look at the following resources:
+原库复跑会给出新的运行号，模型调用数为零。配置后端模型密钥后，可在版本页选“现场生成”从一段空对话重新回答；选源页则固定前文，只改生成节点能读到的历史。页面显示本次 SQL 与整表判定。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 项目结构
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| 入口 | 实现 |
+| --- | --- |
+| 课程首页与存值画布 | 首页保留课程入口，`/harness` 使用课程视觉组件展示节点和连线。[画布](app/harness/page.tsx) · [工作流](app/harness/workflow.json) |
+| 人工选源 | 选问句、上轮交付、引用方式、原话片段和目标字段，提交 `@training.cosql/FLOW_HARNESS` 并轮询同一运行号。[交互](app/harness/scope/canvas.tsx) · [Spring 请求](app/harness/scope/flow.ts) |
+| 版本对照 | 运行旧版或 v3 的整段对话，按题展开历史修复、预期以及失败项。[运行面板](app/harness/versions/run-dialogue.tsx) · [逐题页面](app/harness/versions/page.tsx) |
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+前端基于课程 `dev_main`，两个 API 前缀通过 Next 转发到同一 Spring 服务。画布使用课程发布的视觉框架版本。[前端基线](https://github.com/ymxiong/rsi-data-platform/tree/29ecb6c0b3abe32a5df2a649b22085377c86fce7) · [visual-core 源码版本](https://github.com/ymxiong/rsi-data-visual/tree/b80f121c3752f5cb2b566983f0ba664c57c9d13c) · [请求转发](next.config.ts)

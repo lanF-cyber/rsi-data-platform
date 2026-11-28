@@ -1,0 +1,542 @@
+[
+  {
+    "name": "among-1-selected",
+    "canvas": {
+      "id": "cosql-harness",
+      "experiment": "scope",
+      "mode": "live",
+      "operation": "start",
+      "questionId": "dev86_turn5",
+      "case": "among",
+      "arm": "selected",
+      "ticket": "6f84b1e855e45d27a8cf8b80b69df17e",
+      "parent": "",
+      "elements": [
+        {
+          "id": "catalog"
+        },
+        {
+          "id": "generate"
+        },
+        {
+          "id": "lookup_value"
+        },
+        {
+          "id": "submit"
+        },
+        {
+          "id": "t4_set"
+        }
+      ],
+      "links": [
+        {
+          "fromElementId": "catalog",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "lookup_value"
+        },
+        {
+          "fromElementId": "lookup_value",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "submit"
+        },
+        {
+          "fromElementId": "t4_set",
+          "toElementId": "generate",
+          "cue": "of those countries"
+        }
+      ]
+    },
+    "receipt": {
+      "state": "complete",
+      "case": "dev86_turn5",
+      "variant": "among",
+      "database": "world_1",
+      "arm": "selected",
+      "parent": "",
+      "sources": [
+        {
+          "turn": 4,
+          "kind": "set",
+          "cue": "of those countries"
+        }
+      ],
+      "history_turns": [
+        4
+      ],
+      "question": "Which of those countries are in North America?",
+      "sql": "SELECT c.Name FROM country c WHERE c.Continent = 'North America' AND EXISTS (SELECT 1 FROM countrylanguage l WHERE l.CountryCode = c.Code AND TRIM(l.Language) = 'Chinese') ORDER BY c.Name",
+      "columns": [
+        "Name"
+      ],
+      "rows": 3,
+      "first_rows": [
+        [
+          "Canada"
+        ],
+        [
+          "Costa Rica"
+        ],
+        [
+          "United States"
+        ]
+      ],
+      "note": "",
+      "followup": "",
+      "set_match": true,
+      "check_limit": 3,
+      "checks_used": 0,
+      "model_calls": 1,
+      "mode": "live",
+      "lookup": "on",
+      "ticket": "6f84b1e855e45d27a8cf8b80b69df17e",
+      "structure_sha256": "b71f160938535d763e10cfb7b66f4bb12e111325b9f8ff606e72396a03bd745c",
+      "receipt_checked": true
+    }
+  },
+  {
+    "name": "output-wrong-prefix-1-reminder",
+    "canvas": {
+      "id": "cosql-harness",
+      "experiment": "scope",
+      "mode": "live",
+      "operation": "start",
+      "questionId": "dev86_turn6",
+      "case": "original",
+      "arm": "reminder",
+      "ticket": "20babd2b68585fd4a6612f8071d973d6",
+      "parent": "",
+      "elements": [
+        {
+          "id": "catalog"
+        },
+        {
+          "id": "generate"
+        },
+        {
+          "id": "lookup_value"
+        },
+        {
+          "id": "submit"
+        },
+        {
+          "id": "history"
+        },
+        {
+          "id": "requested"
+        }
+      ],
+      "links": [
+        {
+          "fromElementId": "catalog",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "lookup_value"
+        },
+        {
+          "fromElementId": "lookup_value",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "submit"
+        },
+        {
+          "fromElementId": "history",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "requested",
+          "toElementId": "generate",
+          "cue": "official languages"
+        }
+      ]
+    },
+    "receipt": {
+      "state": "complete",
+      "case": "dev86_turn6",
+      "variant": "original",
+      "database": "world_1",
+      "arm": "reminder",
+      "parent": "",
+      "sources": [],
+      "output_span": "official languages",
+      "history_turns": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "question": "What are the official languages of these countries?",
+      "sql": "SELECT l.Language AS official_language FROM country c JOIN countrylanguage l ON l.CountryCode=c.Code WHERE c.Name IN ('Canada','Costa Rica','United States') AND TRIM(l.IsOfficial)='T' ORDER BY c.Name,l.Language",
+      "columns": [
+        "official_language"
+      ],
+      "rows": 4,
+      "first_rows": [
+        [
+          "English"
+        ],
+        [
+          "French"
+        ],
+        [
+          "Spanish"
+        ],
+        [
+          "English"
+        ]
+      ],
+      "note": "",
+      "followup": "",
+      "set_match": false,
+      "check_limit": 3,
+      "checks_used": 0,
+      "model_calls": 1,
+      "mode": "live",
+      "lookup": "on",
+      "ticket": "20babd2b68585fd4a6612f8071d973d6",
+      "structure_sha256": "b74db7da786b824d8dd81c55f94eb1a698b15dbc2c4f85cfa82083f52919ad66",
+      "receipt_checked": true
+    }
+  },
+  {
+    "name": "output-wrong-prefix-1-selected",
+    "canvas": {
+      "id": "cosql-harness",
+      "experiment": "scope",
+      "mode": "live",
+      "operation": "start",
+      "questionId": "dev86_turn6",
+      "case": "original",
+      "arm": "selected",
+      "ticket": "c30de99dd9da55e38ee622c185f55acd",
+      "parent": "",
+      "elements": [
+        {
+          "id": "catalog"
+        },
+        {
+          "id": "generate"
+        },
+        {
+          "id": "lookup_value"
+        },
+        {
+          "id": "submit"
+        },
+        {
+          "id": "t5_set"
+        },
+        {
+          "id": "requested"
+        }
+      ],
+      "links": [
+        {
+          "fromElementId": "catalog",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "lookup_value"
+        },
+        {
+          "fromElementId": "lookup_value",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "submit"
+        },
+        {
+          "fromElementId": "t5_set",
+          "toElementId": "generate",
+          "cue": "these countries"
+        },
+        {
+          "fromElementId": "requested",
+          "toElementId": "generate",
+          "cue": "official languages"
+        }
+      ]
+    },
+    "receipt": {
+      "state": "complete",
+      "case": "dev86_turn6",
+      "variant": "original",
+      "database": "world_1",
+      "arm": "selected",
+      "parent": "",
+      "sources": [
+        {
+          "turn": 5,
+          "kind": "set",
+          "cue": "these countries"
+        }
+      ],
+      "output_span": "official languages",
+      "history_turns": [
+        5
+      ],
+      "question": "What are the official languages of these countries?",
+      "sql": "SELECT l.Language AS \"Official language\" FROM country c JOIN countrylanguage l ON l.CountryCode=c.Code WHERE c.Continent='North America' AND l.IsOfficial='T' ORDER BY c.Name,l.Language",
+      "columns": [
+        "Official language"
+      ],
+      "rows": 35,
+      "first_rows": [
+        [
+          "English"
+        ],
+        [
+          "English"
+        ],
+        [
+          "Dutch"
+        ],
+        [
+          "English"
+        ],
+        [
+          "English"
+        ],
+        [
+          "English"
+        ],
+        [
+          "English"
+        ],
+        [
+          "French"
+        ]
+      ],
+      "note": "The earlier query omitted North American countries without a Chinese-language entry; this result covers all North American countries.",
+      "followup": "Did you mean all North American countries or only the countries shown in the previous result?",
+      "set_match": true,
+      "check_limit": 3,
+      "checks_used": 0,
+      "model_calls": 1,
+      "mode": "live",
+      "lookup": "on",
+      "ticket": "c30de99dd9da55e38ee622c185f55acd",
+      "structure_sha256": "266d467e112ed1bfcb956f6cef703ea0ec246ee212c929dc35157cb87c645a43",
+      "receipt_checked": true
+    }
+  },
+  {
+    "name": "reset-1-selected",
+    "canvas": {
+      "id": "cosql-harness",
+      "experiment": "scope",
+      "mode": "live",
+      "operation": "start",
+      "questionId": "dev86_turn5",
+      "case": "original",
+      "arm": "selected",
+      "ticket": "1765b5e1c9c4583ab9079d31a900aa78",
+      "parent": "",
+      "elements": [
+        {
+          "id": "catalog"
+        },
+        {
+          "id": "generate"
+        },
+        {
+          "id": "lookup_value"
+        },
+        {
+          "id": "submit"
+        }
+      ],
+      "links": [
+        {
+          "fromElementId": "catalog",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "lookup_value"
+        },
+        {
+          "fromElementId": "lookup_value",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "submit"
+        }
+      ]
+    },
+    "receipt": {
+      "state": "complete",
+      "case": "dev86_turn5",
+      "variant": "original",
+      "database": "world_1",
+      "arm": "selected",
+      "parent": "",
+      "sources": [],
+      "history_turns": [],
+      "question": "Which countries are in North America?",
+      "sql": "SELECT Name FROM country WHERE Continent = 'North America' ORDER BY Name",
+      "columns": [
+        "Name"
+      ],
+      "rows": 37,
+      "first_rows": [
+        [
+          "Anguilla"
+        ],
+        [
+          "Antigua and Barbuda"
+        ],
+        [
+          "Aruba"
+        ],
+        [
+          "Bahamas"
+        ],
+        [
+          "Barbados"
+        ],
+        [
+          "Belize"
+        ],
+        [
+          "Bermuda"
+        ],
+        [
+          "Canada"
+        ]
+      ],
+      "note": "The database’s North America classification includes territories as well as sovereign countries.",
+      "followup": "",
+      "set_match": true,
+      "check_limit": 3,
+      "checks_used": 0,
+      "model_calls": 1,
+      "mode": "live",
+      "lookup": "on",
+      "ticket": "1765b5e1c9c4583ab9079d31a900aa78",
+      "structure_sha256": "699568373029d0849342588e450c2808f8406bc0180377da7d15b6404ca5da1f",
+      "receipt_checked": true
+    }
+  },
+  {
+    "name": "shown-1-selected",
+    "canvas": {
+      "id": "cosql-harness",
+      "experiment": "scope",
+      "mode": "live",
+      "operation": "start",
+      "questionId": "dev86_turn6",
+      "case": "shown",
+      "arm": "selected",
+      "ticket": "01bd0e46bdb5506ea815ea134096d223",
+      "parent": "",
+      "elements": [
+        {
+          "id": "catalog"
+        },
+        {
+          "id": "generate"
+        },
+        {
+          "id": "lookup_value"
+        },
+        {
+          "id": "submit"
+        },
+        {
+          "id": "t5_shown"
+        }
+      ],
+      "links": [
+        {
+          "fromElementId": "catalog",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "lookup_value"
+        },
+        {
+          "fromElementId": "lookup_value",
+          "toElementId": "generate"
+        },
+        {
+          "fromElementId": "generate",
+          "toElementId": "submit"
+        },
+        {
+          "fromElementId": "t5_shown",
+          "toElementId": "generate",
+          "cue": "the three countries you listed"
+        }
+      ]
+    },
+    "receipt": {
+      "state": "complete",
+      "case": "dev86_turn6",
+      "variant": "shown",
+      "database": "world_1",
+      "arm": "selected",
+      "parent": "",
+      "sources": [
+        {
+          "turn": 5,
+          "kind": "shown",
+          "cue": "the three countries you listed"
+        }
+      ],
+      "history_turns": [
+        5
+      ],
+      "question": "What are the official languages of just the three countries you listed?",
+      "sql": "SELECT c.Name AS Country, l.Language AS OfficialLanguage FROM country c LEFT JOIN countrylanguage l ON l.CountryCode=c.Code AND TRIM(l.IsOfficial)='T' WHERE c.Name IN ('Canada','Costa Rica','United States') ORDER BY c.Name,l.Language",
+      "columns": [
+        "Country",
+        "OfficialLanguage"
+      ],
+      "rows": 4,
+      "first_rows": [
+        [
+          "Canada",
+          "English"
+        ],
+        [
+          "Canada",
+          "French"
+        ],
+        [
+          "Costa Rica",
+          "Spanish"
+        ],
+        [
+          "United States",
+          "English"
+        ]
+      ],
+      "note": "The earlier list omitted other North American countries because it was filtered to countries that list Chinese; this result covers only the three you asked for.",
+      "followup": "",
+      "set_match": false,
+      "check_limit": 3,
+      "checks_used": 0,
+      "model_calls": 1,
+      "mode": "live",
+      "lookup": "on",
+      "ticket": "01bd0e46bdb5506ea815ea134096d223",
+      "structure_sha256": "9ef475da27a404b01da3f99936d4ddcb8682a072cbc2476df9c4db90d078dcd0",
+      "receipt_checked": true
+    }
+  }
+]

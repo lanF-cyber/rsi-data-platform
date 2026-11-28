@@ -1,0 +1,47 @@
+{
+  "contrast": {
+    "elements": [
+      {
+        "id": "contrast"
+      }
+    ],
+    "links": []
+  },
+  "v3": {
+    "elements": [
+      {
+        "id": "catalog"
+      },
+      {
+        "id": "generate"
+      },
+      {
+        "id": "lookup_value"
+      },
+      {
+        "id": "submit"
+      },
+      {
+        "id": "learn"
+      }
+    ],
+    "links": [
+      {
+        "fromElementId": "catalog",
+        "toElementId": "generate"
+      },
+      {
+        "fromElementId": "generate",
+        "toElementId": "lookup_value"
+      },
+      {
+        "fromElementId": "generate",
+        "toElementId": "submit"
+      },
+      {
+        "fromElementId": "submit",
+        "toElementId": "learn"
+      }
+    ]
+  }
+}

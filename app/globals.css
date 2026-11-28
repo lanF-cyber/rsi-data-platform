@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 :root {
+  --font-geist-sans: system-ui, sans-serif;
+  --font-geist-mono: ui-monospace, monospace;
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -14,6 +16,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
+  --font-geist-sans: system-ui, sans-serif;
+  --font-geist-mono: ui-monospace, monospace;
     --background: #0a0a0a;
     --foreground: #ededed;
   }
