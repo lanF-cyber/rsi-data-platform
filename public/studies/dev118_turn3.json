@@ -1,0 +1,105 @@
+{
+  "id": "study-dev118_turn3",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev118_turn3",
+    "database": "world_1",
+    "title": "What are the countries where arabic language is spoken",
+    "flow": "@training.cosql/FLOW_STUDY_DEV118_TURN3",
+    "category": "专项问次",
+    "count": 1,
+    "questions": [
+      {
+        "id": "dev118_turn1",
+        "user": "List the names of the countries where English or Dutch is an official language. Return one row per country."
+      },
+      {
+        "id": "dev118_turn2",
+        "user": "What is the official language in Belgium?"
+      },
+      {
+        "id": "dev118_turn3",
+        "user": "What are the countries where arabic language is spoken"
+      }
+    ],
+    "series": [
+      "指代与范围筛查"
+    ],
+    "numberedCase": null,
+    "counts": {
+      "matched": 1,
+      "different": 0,
+      "ungraded": 0
+    }
+  }
+}

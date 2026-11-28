@@ -1,0 +1,111 @@
+{
+  "id": "study-dev90_turn4",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev90_turn4",
+    "database": "student_transcripts_tracking",
+    "title": "List all course enrollment IDs tied at that minimum among the IDs appearing in at least one transcript.",
+    "flow": "@training.cosql/FLOW_STUDY_DEV90_TURN4",
+    "category": "专项问次",
+    "count": 4,
+    "questions": [
+      {
+        "id": "dev90_turn1",
+        "user": "How many times at most can a course enrollment result show in different transcripts?"
+      },
+      {
+        "id": "dev90_turn2",
+        "user": "What are the course enrollment ids for those, please?"
+      },
+      {
+        "id": "dev90_turn3",
+        "user": "Among enrollment IDs appearing on at least one transcript, what is the smallest number of different transcripts containing any one ID?"
+      },
+      {
+        "id": "dev90_turn4",
+        "user": "List all course enrollment IDs tied at that minimum among the IDs appearing in at least one transcript."
+      }
+    ],
+    "series": [
+      "指代与范围筛查",
+      "历史失分题定向复测",
+      "缺项与报表范围对照"
+    ],
+    "numberedCase": null,
+    "counts": {
+      "matched": 4,
+      "different": 0,
+      "ungraded": 0
+    }
+  }
+}

@@ -1,14 +1,12 @@
-# RSI 数据平台前端 · CoSQL 多轮查询
+# CoSQL 多轮查询实验 · RSI 前端
 
-陈嘉龙，第四周 4.2。同一句“这些国家的官方语言是什么”，沿用上次展示的三国会查出 4 行，回到上轮所问的北美集合则得到 35 行。页面保留这两种选择的连线和原库结果。[个人后端](https://github.com/lanF-cyber/rsi-data-spring-boot) · [研究报告与 14 道逐题对照](https://github.com/lanF-cyber/data-agent-research/tree/main/weeks/week-04/reference-resolution)
+陈嘉龙｜第四周 4.2｜数据 Agent 的多轮指代消解
 
-## Case 1–10 验收
-
-十道题各有一份课程画布 JSON，包含提问所需的前文、节点和标注原话的连线。按下文启动后打开 [Case 1–10](http://127.0.0.1:3000/harness/cases)，选择编号并点击“运行 Case”。右侧画布提交给对应的 Spring 流程，页面显示本次运行号、SQL、行数和整表判定。默认用原库复跑，配置后端模型密钥后也可现场生成。[十份前端画布](public/cases) · [逐题结果、原因与后端流程](https://github.com/lanF-cyber/rsi-data-spring-boot/blob/homework/harness/cases.md)
+本项目是课程 RSI 数据平台的前端。用户在同一段对话中连续查询数据库，后续问题可能省略查询对象、沿用上一轮的集合，也可能切换范围。前端把当前提问、可引用的前文和返回字段显示在同一画布上。点击运行后，后端按这份画布执行查询，页面显示本次运行号、实际 SQL 和结果表。[个人后端](https://github.com/lanF-cyber/rsi-data-spring-boot) · [研究报告](https://github.com/lanF-cyber/data-agent-research/tree/main/weeks/week-04/reference-resolution)
 
 ## 启动
 
-Windows x64 需 PowerShell 7.4+、Git、Python 3.10+ 和 Node.js 24。将课程提供的 `settings.xml`、`0.1.2.zip` 放在同一目录。在前端仓库的上一级目录执行以下命令，让前后端并排存放。
+Windows x64 需 PowerShell 7.4+、Git、Python 3.10+ 和 Node.js 24。将课程提供的 `settings.xml` 和 `0.1.2.zip` 放在同一目录。在前端的上一级目录执行以下命令。准备脚本识别同级的个人前端，缺少时自动克隆。
 
 ~~~powershell
 git clone https://github.com/lanF-cyber/rsi-data-spring-boot.git
@@ -17,25 +15,18 @@ cd rsi-data-spring-boot
 ./scripts/start.ps1
 ~~~
 
-准备脚本会识别已有个人前端，缺少时自动克隆，按课程版本构建 `@horsecoder/visual-core`，并构建课程后端。停止本次启动的服务用 `./scripts/start.ps1 -Stop`。[模型密钥设置、端口与日志](https://github.com/lanF-cyber/rsi-data-spring-boot#启动完整平台)
+替换材料目录后运行。停止本次服务用 `./scripts/start.ps1 -Stop`。[后端环境、模型密钥和命令行复验](https://github.com/lanF-cyber/rsi-data-spring-boot#启动完整平台)
 
-## 从两道题看画布
+## 评审页面
 
-1. 在[版本对照](http://127.0.0.1:3000/harness/versions)选 `dev235`、v3 和“原库复跑”。第一问按出发机场 AHD 得到 10 个航班号，续问“这些航班号属于哪些航司”得到 8 家。切到旧版可以看到同样两问都交了空表。每轮展示用户原话、执行 SQL、完整行数和表预览。
-2. 在[多轮选源](http://127.0.0.1:3000/harness/scope)选“第 6 轮 · 这些国家的官方语言”，第 5 轮交付保留三国错答。“完整历史加范围提醒”复跑得到 4 行，“手工选择历史”把 `these countries` 接到第 5 轮原问的北美集合，得到 35 行。点击“查看完整交付表”可查每一行。若改问“刚才列出的三个国家”，选择“展示的行”后得到 4 行。
-3. 在[存值核验](http://127.0.0.1:3000/harness)切换 `lookup_value` 节点，查看“联合航空有哪些始发机场”实际执行的试查与交付。
+| 页面 | 输入与操作 | 结果 |
+| --- | --- | --- |
+| [编号案例](http://127.0.0.1:3000/harness/cases) | 选择 Case 1–14，阅读对话输入、人工调整依据和预期差异，点击运行。前十项沿用课程验收编号。 | 原库复跑重新执行归档 SQL。现场生成用画布和用户输入生成新的 SQL。每题均链接到两个项目的 JSON 和运行结果。[前端画布](public/cases) |
+| [全部专项实验](http://127.0.0.1:3000/harness/studies) | 按题号、库名或问题检索 186 个专项问次或对照输入、10 个报表场景，以及本次分析引用的历史题号。 | 一次运行复核该题所有对应条件。选中其中一条可查看实际输入、上一轮结果、SQL 与整表判定。报表场景还支持重新生成操作。[案例索引](public/studies/index.json) |
+| [连续对话的版本对照](http://127.0.0.1:3000/harness/versions) | 选择旧版或 v3，从第一问运行同一段对话。 | 逐轮比较范围、字段、返回行数和整表得分。 |
+| [历史引用](http://127.0.0.1:3000/harness/scope) | 将“这些国家”连接至上一轮原问的集合，或上一答实际展示的三国。 | 同一份前文下，两种查询范围分别得到 35 行与 4 行官方语言记录。 |
+| [数据库存值核验](http://127.0.0.1:3000/harness) | 切换专用查值节点，运行联合航空始发机场查询。 | 检查通用试查、专用查值及实际返回的机场代码。 |
 
-原库复跑会给出新的运行号，模型调用数为零。配置后端模型密钥后，可在版本页选“现场生成”从一段空对话重新回答；选源页则固定前文，只改生成节点能读到的历史。页面显示本次 SQL 与整表判定。
+例如，Case 9 的上一问选出两名歌手，本轮询问两人的国籍。两人都是美国国籍，正确的结果表有一列两行。页面同时保留旧查询多返回姓名、一次现场查询错误去重和调整后按人保留两行的记录。[Case 9 结果与 SQL](https://github.com/lanF-cyber/rsi-data-spring-boot/blob/homework/harness/results/case9.json)
 
-## 项目结构
-
-| 入口 | 实现 |
-| --- | --- |
-| 十个编号案例 | 课程画布加载独立的 Case JSON，运行时读取当前画布，向同一编号的 Spring 流程提交节点和连线。[页面](app/harness/cases/cases.tsx) · [案例 JSON](public/cases) |
-| 课程首页与存值画布 | 首页保留课程入口，`/harness` 使用课程视觉组件展示节点和连线。[画布](app/harness/page.tsx) · [工作流](app/harness/workflow.json) |
-| 人工选源 | 选问句、上轮交付、引用方式、原话片段和目标字段，提交 `@training.cosql/FLOW_HARNESS` 并轮询同一运行号。[交互](app/harness/scope/canvas.tsx) · [Spring 请求](app/harness/scope/flow.ts) |
-| 版本对照 | 运行旧版或 v3 的整段对话，按题展开历史修复、预期以及失败项。[运行面板](app/harness/versions/run-dialogue.tsx) · [逐题页面](app/harness/versions/page.tsx) |
-
-前端基于课程 `dev_main`，两个 API 前缀通过 Next 转发到同一 Spring 服务。画布使用课程发布的视觉框架版本。[前端基线](https://github.com/ymxiong/rsi-data-platform/tree/29ecb6c0b3abe32a5df2a649b22085377c86fce7) · [visual-core 源码版本](https://github.com/ymxiong/rsi-data-visual/tree/b80f121c3752f5cb2b566983f0ba664c57c9d13c) · [请求转发](next.config.ts)
-
-准备完成后，可在前端根目录执行 `node node_modules/typescript/bin/tsc -p tsconfig.harness.json` 检查四个作业页面的类型，执行 `node node_modules/next/dist/bin/next build` 构建生产包。
+页面使用课程 `@horsecoder/visual-core` 读取节点和连线。Next 将请求转发到 Spring 的 RSI Flow 接口，运行号用于轮询同一次任务。准备完成后，可在前端根目录运行 `node node_modules/typescript/bin/tsc -p tsconfig.harness.json` 核对作业页面类型，运行 `node node_modules/next/dist/bin/next build` 构建生产包。[前端基线](https://github.com/ymxiong/rsi-data-platform/tree/29ecb6c0b3abe32a5df2a649b22085377c86fce7) · [视觉框架版本](https://github.com/ymxiong/rsi-data-visual/tree/b80f121c3752f5cb2b566983f0ba664c57c9d13c) · [请求转发](next.config.ts)

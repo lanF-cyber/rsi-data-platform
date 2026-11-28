@@ -1,0 +1,104 @@
+{
+  "id": "study-dev235_turn2",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev235_turn2",
+    "database": "flight_2",
+    "title": "查询 AHD 始发航班所属航司",
+    "flow": "@training.cosql/FLOW_STUDY_DEV235_TURN2",
+    "category": "专项问次",
+    "count": 9,
+    "questions": [
+      {
+        "id": "dev235_turn1",
+        "user": "Can you list all the flight numbers that have a source airport value of AHD?"
+      },
+      {
+        "id": "dev235_turn2",
+        "user": "Can you list the names of all the unique airlines that belong to those flight numbers?"
+      }
+    ],
+    "series": [
+      "RSI 连续对话",
+      "缺项与报表范围对照",
+      "专项引用的存值历史对照",
+      "专项引用的续问版本对照"
+    ],
+    "numberedCase": 8,
+    "counts": {
+      "matched": 4,
+      "different": 5,
+      "ungraded": 0
+    }
+  }
+}

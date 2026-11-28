@@ -1,0 +1,131 @@
+{
+  "id": "case13",
+  "elements": [
+    {
+      "id": "catalog",
+      "name": "巡检 flight_2",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": "generate",
+      "name": "按本轮问意生成 SQL",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 105
+    },
+    {
+      "id": "lookup_value",
+      "name": "核对目的机场代码",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 211
+    },
+    {
+      "id": "submit",
+      "name": "返回航班总数",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 211
+    },
+    {
+      "id": "learn",
+      "name": "保存已核实的存值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 20
+    },
+    {
+      "id": "requested",
+      "name": "指定计数字段",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 233,
+      "y": 18
+    }
+  ],
+  "links": [
+    {
+      "id": "catalog-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "catalog",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-lookup_value",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "lookup_value"
+    },
+    {
+      "id": "generate-submit",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "submit"
+    },
+    {
+      "id": "submit-learn",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "submit",
+      "toElementId": "learn"
+    },
+    {
+      "id": "requested-generate",
+      "name": "How many flights",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "requested",
+      "toElementId": "generate"
+    }
+  ],
+  "caseInfo": {
+    "number": 13,
+    "questionId": "dev111_turn1",
+    "database": "flight_2",
+    "title": "统计抵达 Aberdeen 的航班",
+    "questions": [
+      {
+        "id": "dev111_turn1",
+        "user": "How many flights are arriving in the city called Aberdeen?"
+      }
+    ],
+    "reason": "城市名位于机场表，航班表记录目的机场代码。旧查询直接比较两列，遗漏代码中带空格的航班。修正查询对齐目的地关联键，统计所有航司抵达该市的航班。",
+    "publishedReference": [
+      true,
+      false
+    ],
+    "publishedInputUnchanged": true,
+    "resultSummary": "抵达 Aberdeen 的航班数由 0 班变为 21 班。"
+  }
+}

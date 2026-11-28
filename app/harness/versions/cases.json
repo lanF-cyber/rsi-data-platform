@@ -793,7 +793,7 @@
         "followup": ""
       },
       "question_zh": "Gonzalo Higuaín 的会员等级",
-      "failure": "姓名末尾有空格；大小写不敏感比较仍然匹配不到。",
+      "failure": "姓名末尾带空格，忽略大小写也无法匹配完整姓名。",
       "context_role": "本轮已给全范围",
       "published": {
         "sql": "SELECT Level_of_membership FROM visitor WHERE name  =   \"Gonzalo Higuaín \"",
@@ -1223,7 +1223,7 @@
         "followup": ""
       },
       "question_zh": "从 Aberdeen 起飞的航班数",
-      "failure": "方向已从抵达换成始发，旧版始发机场码仍未对齐。",
+      "failure": "本轮改查始发航班，旧查询比较机场代码时遗漏了存值中的空格。",
       "context_role": "本轮点明城市与方向",
       "published": {
         "sql": "SELECT count ( * )  FROM FLIGHTS AS T1 JOIN AIRPORTS AS T2 ON T1.sourceAirport   =   T2.AirportCode WHERE T2.City   =   \"Aberdeen\"",

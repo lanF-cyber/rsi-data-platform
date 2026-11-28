@@ -1,0 +1,1976 @@
+[
+  {
+    "key": "dev2_turn1",
+    "title": "Hi!  Can you tell me how many unique template IDs there are?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev2_turn2",
+    "title": "How many of those 12 template IDs are used by more than one document?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 8
+  },
+  {
+    "key": "dev2_turn3",
+    "title": "For the templates used by more than one document, list each matching template ID and document ID.",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev5_turn1",
+    "title": "how many female dogs have gone through treatment",
+    "database": "dog_kennels",
+    "category": "专项引用的历史问次",
+    "count": 3
+  },
+  {
+    "key": "dev5_turn2",
+    "title": "what are their ages",
+    "database": "dog_kennels",
+    "category": "专项引用的历史问次",
+    "count": 3
+  },
+  {
+    "key": "dev6_turn1",
+    "title": "How many teachers are there?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev6_turn2",
+    "title": "How many course assignments are recorded in the teaching schedule?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev6_turn3",
+    "title": "For each teacher with a scheduled assignment, give their name and the number of scheduled courses they teach.",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev6_turn4",
+    "title": "For every teacher in the teacher table, list their name and age as a number of years.",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev12_turn1",
+    "title": "Can you list all nations whose government is US territory?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev12_turn2",
+    "title": "Hmm, I also want to know their GNP and population.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev12_turn3",
+    "title": "Please find out the average GNP and total population of those nations.",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev13_turn1",
+    "title": "give me the total surface area of the continent\n Asia",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev13_turn2",
+    "title": "what is the local name",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev13_turn3",
+    "title": "What is Aruba's code?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev17_turn1",
+    "title": "which models are lighter than 3500?",
+    "database": "car_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev17_turn2",
+    "title": "what is the weight of  BMW?",
+    "database": "car_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev17_turn3",
+    "title": "what is the name of the id 2?",
+    "database": "car_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev18_turn2",
+    "title": "Of the 239 countries, how many different forms of government are there among them?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev18_turn4",
+    "title": "Of the 239 countries, how many of them have a Republic government form?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev21_turn1",
+    "title": "delta airline is from which country?",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev21_turn2",
+    "title": "what is the destination airport of flight no 44?",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev22_turn1",
+    "title": "How many courses in this table?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev22_turn2",
+    "title": "Among courses with at least one enrollment record, which course names have the fewest enrollments? Include ties.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev23_turn1",
+    "title": "how many concert are presented on the table",
+    "database": "concert_singer",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev23_turn2",
+    "title": "show the stadium name and the number of concerts in each stadium",
+    "database": "concert_singer",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev23_turn3",
+    "title": "what is the capacity of Stark's Park",
+    "database": "concert_singer",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev23_turn4",
+    "title": "List the names of all concerts in the database across all venues.",
+    "database": "concert_singer",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev24_turn1",
+    "title": "How many different treatments are there?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev24_turn2",
+    "title": "Show the complete record for the treatment with the highest recorded cost. Include all treatments tied at that cost.",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev24_turn3",
+    "title": "What was the recorded cost of the most recent treatment across all treatment types?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev25_turn2",
+    "title": "what country is their destination of the first three?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev28_turn1",
+    "title": "统计抵达 Aberdeen 或 Abilene 的航班",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev30_turn2",
+    "title": "What are their original air dates?",
+    "database": "tvshow",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev30_turn3",
+    "title": "Who are the writers of these cartoons?",
+    "database": "tvshow",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev32_turn2",
+    "title": "What about the average age of the winners from all matches?",
+    "database": "wta_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev34_turn2",
+    "title": "And what about students that don't have a cat pet?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev34_turn3",
+    "title": "And what are their ids?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev36_turn1",
+    "title": "what is the source airport for United Airlines?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev36_turn2",
+    "title": "What are the flight numbers for United Airlines?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev36_turn3",
+    "title": "Where is flight 28 going to?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 4
+  },
+  {
+    "key": "dev36_turn4",
+    "title": "What about flight 29?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev38_turn1",
+    "title": "统计联合航空抵达 Aberdeen 的航班",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev38_turn2",
+    "title": "列出联合航空的其他目的地城市",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev39_turn1",
+    "title": "Show the name of the teacher for the math course please?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev39_turn2",
+    "title": "What grades do they teach?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev44_turn1",
+    "title": "find id of the tv channels that are from countries with more than two tv channels",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev44_turn2",
+    "title": "For all the channels in the previous result, list only the package option of each channel, one row per channel.",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev49_turn2",
+    "title": "Which of these are hiring?",
+    "database": "employee_hire_evaluation",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev57_turn1",
+    "title": "Can you tell me what the total number of votes are for the states of \"NY\" and \"CA\"?",
+    "database": "voter_1",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev68_turn2",
+    "title": "How many of them earning more than 300000",
+    "database": "poker_player",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev68_turn3",
+    "title": "May i get the name detail of both players",
+    "database": "poker_player",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev70_turn2",
+    "title": "Excellent!  Can you show me a list of all 15 students and list their first names, middle names, and last names?",
+    "database": "student_transcripts_tracking",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev71_turn1",
+    "title": "How many students are there?",
+    "database": "pets_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev71_turn2",
+    "title": "How old is the student whose last name is 'Smith’?",
+    "database": "pets_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev72_turn2",
+    "title": "Great!  Can you show me the name (first and last), major and age of those two students?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev72_turn3",
+    "title": "Great!  Now can you filter this list to show me which student(s) have a pet other than a cat?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev76_turn1",
+    "title": "how many students are enrolled in a bachelor degree program?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev76_turn2",
+    "title": "what are their student IDs?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev76_turn3",
+    "title": "Who are the students with student id 9?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev76_turn4",
+    "title": "what about id 7?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev76_turn5",
+    "title": "For students enrolled in a Bachelor's program, give their first, middle and last names and the summary name of their Bachelor's program.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev78_turn2",
+    "title": "Show me the teacher id with the number of courses they teach.",
+    "database": "course_teach",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev85_turn1",
+    "title": "按姓名查询会员等级",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev85_turn2",
+    "title": "whose membership level is 5?",
+    "database": "museum_visit",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev85_turn3",
+    "title": "how many numbers of persons whose membership level is greater than 5?",
+    "database": "museum_visit",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev85_turn4",
+    "title": "What is the age of membership level 8?",
+    "database": "museum_visit",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev85_turn5",
+    "title": "how many persons who have membership level greater than 4?",
+    "database": "museum_visit",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev85_turn6",
+    "title": "please sort the names of persons whose age from old to young according to the membership level?",
+    "database": "museum_visit",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev86_turn1",
+    "title": "Which countries have the largest number of recorded languages? List the names of all countries tied for the most.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev86_turn2",
+    "title": "How many languages are spoken in Canada?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev86_turn3",
+    "title": "What are the names of those languages?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 11
+  },
+  {
+    "key": "dev86_turn4",
+    "title": "How many countries is Chinese spoken in?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev86_turn5",
+    "title": "Which of those countries are in North America?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 22
+  },
+  {
+    "key": "dev86_turn6",
+    "title": "确定官方语言查询引用的国家范围",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 35
+  },
+  {
+    "key": "dev87_turn2",
+    "title": "What are their names?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev88_turn2",
+    "title": "What about in Europe?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev89_turn3",
+    "title": "Can you provide me with the template type code for these three Temple ids?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev90_turn1",
+    "title": "How many times at most can a course enrollment result show in different transcripts?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev90_turn2",
+    "title": "What are the course enrollment ids for those, please?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev90_turn3",
+    "title": "Among enrollment IDs appearing on at least one transcript, what is the smallest number of different transcripts containing any one ID?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev90_turn4",
+    "title": "List all course enrollment IDs tied at that minimum among the IDs appearing in at least one transcript.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev90_turn5",
+    "title": "Across all transcript content records, what is the average of the recorded student course IDs?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev91_turn1",
+    "title": "What are the names of the properties with more that one room?",
+    "database": "real_estate_properties",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev91_turn2",
+    "title": "List the property names of all houses, plus apartments that have more than one room. Apply the room-count condition only to apartments.",
+    "database": "real_estate_properties",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev91_turn3",
+    "title": "For those properties, list each property name and its room count.",
+    "database": "real_estate_properties",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev92_turn1",
+    "title": "How many airports are there?",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev92_turn2",
+    "title": "统计有始发航班的机场",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev92_turn3",
+    "title": "统计抵达 ASY 的航班",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev92_turn4",
+    "title": "Of those flights arriving in ASY, how many in total depart from either APG or ABR?",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev94_turn2",
+    "title": "Hmm, I want to know the first and last names of owners and also their emails.",
+    "database": "dog_kennels",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev98_turn1",
+    "title": "What are the names of the singers who were born in either 1948 or 1949?",
+    "database": "singer",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev98_turn2",
+    "title": "保留两名歌手各自的国籍记录",
+    "database": "singer",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev101_turn3",
+    "title": "What was their best finish?",
+    "database": "poker_player",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev102_turn2",
+    "title": "How many of them are there have no performance?",
+    "database": "orchestra",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev102_turn3",
+    "title": "Can you show me its id and its name please?",
+    "database": "orchestra",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev104_turn3",
+    "title": "how many of those flights go to airport \"ASY\"?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev106_turn1",
+    "title": "What is the average life expectancy for each government form?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev106_turn2",
+    "title": "Can you show me only those government forms whose average life expectancy is greater than 72?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 7
+  },
+  {
+    "key": "dev106_turn3",
+    "title": "What is the population of each of those?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev107_turn1",
+    "title": "Which TV channels do not play any cartoons by Ben Jones?  List the ids.",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev107_turn2",
+    "title": "And which channels play Ben Jones's cartoons?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev107_turn3",
+    "title": "What are the titles of the Ben Jones cartoons that those channels play?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev111_turn1",
+    "title": "统计抵达 Aberdeen 的航班",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev111_turn2",
+    "title": "统计从 Aberdeen 始发的航班",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev112_turn1",
+    "title": "List African countries whose population is smaller than the population of at least one Asian country.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev112_turn2",
+    "title": "FROM WHICH CONTINENT IS ARUBA",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev117_turn3",
+    "title": "Find the flight number of APG?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev118_turn1",
+    "title": "List the names of the countries where English or Dutch is an official language. Return one row per country.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev118_turn2",
+    "title": "What is the official language in Belgium?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev118_turn3",
+    "title": "What are the countries where arabic language is spoken",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev118_turn4",
+    "title": "Please tell me all the languages spoken in Egypt.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev118_turn5",
+    "title": "Can you tell me the number of countries where Arabic is the official language.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev119_turn1",
+    "title": "What are the populations of every country in Africa?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev119_turn2",
+    "title": "What are the names and populations of every country in Asia?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev119_turn3",
+    "title": "List the Asian countries whose population is larger than that of at least one African country.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev119_turn4",
+    "title": "For those countries, list each country name and its population.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev119_turn5",
+    "title": "For those same countries, list each country name and its form of government.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev122_turn1",
+    "title": "List all template IDs and the document ID of each associated document. Keep unused templates, with a blank document ID.",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev122_turn2",
+    "title": "Keep that full template list and show the associated document ID beside each template ID, including blank IDs for unused templates.",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev122_turn3",
+    "title": "Alright!  Can you show me a list of the Template_IDs for each template that is not associated with a Document_ID?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev126_turn1",
+    "title": "Which country tv channels some cartoon written by todd casey?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev126_turn2",
+    "title": "What is the title of cartoon written by todd casey?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev126_turn3",
+    "title": "Who directed the cartoon titled enter the outsiders?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev129_turn1",
+    "title": "Can you please show the names of the battles that had no ships lost in the 'English Channel'?",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev129_turn2",
+    "title": "What are the results of those battles?",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev129_turn3",
+    "title": "Who are the Bulgarian commanders of those battles, please?",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev129_turn4",
+    "title": "What were the dates of those battles?",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev129_turn5",
+    "title": "Who were the latin commanders of those battles?",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev130_turn2",
+    "title": "What is the most products that one shop has?",
+    "database": "employee_hire_evaluation",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev130_turn3",
+    "title": "What about the minimum number or products that one shop has?",
+    "database": "employee_hire_evaluation",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev134_turn4",
+    "title": "what is Timothy Anna Ward's date first registered?",
+    "database": "student_transcripts_tracking",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev135_turn1",
+    "title": "How many dog owners live in Virginia?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev135_turn2",
+    "title": "What is their name?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev135_turn3",
+    "title": "And the name of their dog?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev135_turn4",
+    "title": "What breed of dog is bessie?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev135_turn5",
+    "title": "And what size dog is she?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev137_turn1",
+    "title": "统计联合航空飞往 ASY 的航班",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev137_turn2",
+    "title": "What is the airline ID of United Airlines?",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev137_turn3",
+    "title": "统计飞往 ASY 的指定航司",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev145_turn3",
+    "title": "could you list the models from the previous two questions with no duplicates please",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev145_turn4",
+    "title": "can you list the models that weight greater than 3500 or have the maker General Motors, but not both",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev147_turn5",
+    "title": "What about for Afghanistan?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev147_turn6",
+    "title": "How many other countries speak Dari?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev150_turn1",
+    "title": "What are the regions that use English, please?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev150_turn2",
+    "title": "What are the regions that use Dutch, please?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev150_turn3",
+    "title": "Among countries in those regions with a recorded Dutch language entry, list their distinct national life expectancy values.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev154_turn1",
+    "title": "For each incident caused by a ship with tonnage code t, list the recorded number of people killed.",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev154_turn2",
+    "title": "For each of those incidents, list the recorded number of people injured, including zero counts.",
+    "database": "battle_death",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev155_turn2",
+    "title": "What about the number of car makers in the country USA?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev155_turn3",
+    "title": "How about in the country Germany?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev155_turn4",
+    "title": "What about France?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev157_turn2",
+    "title": "And their names?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev158_turn1",
+    "title": "What are the codes of the countries that do not speak English?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev158_turn2",
+    "title": "What are the codes of the countries that do not speak English whose government forms are not Republic?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev158_turn3",
+    "title": "For the countries from the previous question, list each recorded country-code and language pair. Include only recorded pairs.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev159_turn1",
+    "title": "Show every column of the records for professionals who live in Indiana.",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev159_turn2",
+    "title": "ok, I need to know the cell number of taryn",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev163_turn2",
+    "title": "which of those is not used in a document",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev165_turn1",
+    "title": "What is the population in Asian continent?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev165_turn2",
+    "title": "Across all countries, which language is recorded with a percentage of exactly 9.5? Give one name per matching language record.",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev172_turn1",
+    "title": "how many students live in North Carolina?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev172_turn2",
+    "title": "What are their first and last names?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 8
+  },
+  {
+    "key": "dev172_turn3",
+    "title": "Which of those do not have degree program id?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 8
+  },
+  {
+    "key": "dev178_turn3",
+    "title": "include teachers id in tha same list",
+    "database": "course_teach",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev181_turn3",
+    "title": "What is the most common content of those TV channels?",
+    "database": "tvshow",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev181_turn5",
+    "title": "Can you please tell me the series name of those TV Channels?",
+    "database": "tvshow",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev186_turn1",
+    "title": "List the names of visitors who have more than one recorded museum visit in total, across any museums.",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev186_turn2",
+    "title": "For those visitors, list their names, visitor IDs and ages.",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev189_turn1",
+    "title": "Among airlines with recorded flights, which have the most flight records? List the names of all tied airlines.",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev189_turn2",
+    "title": "Among airlines with recorded flights, which have the fewest flight records? List the names of all tied airlines.",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev190_turn2",
+    "title": "Great!  Can you filter this list to show just the battle IDs and battle names of the battles that had more than 10 deaths associated with them?",
+    "database": "battle_death",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev190_turn3",
+    "title": "Wonderful!  Can you update this list to include the date of each of these three battles?",
+    "database": "battle_death",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev191_turn2",
+    "title": "What about for dogs?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev195_turn1",
+    "title": "Who is the youngest teacher?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev195_turn2",
+    "title": "What is his hometown?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev195_turn3",
+    "title": "What is the age of Vicente Carretero?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev199_turn2",
+    "title": "Show me other details of those transcripts",
+    "database": "student_transcripts_tracking",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev199_turn3",
+    "title": "Show me transcript dates of those transcripts",
+    "database": "student_transcripts_tracking",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev202_turn1",
+    "title": "For each semester that has at least one enrollment, show its name and the number of enrollment records.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 7
+  },
+  {
+    "key": "dev202_turn2",
+    "title": "Which semester has the most enrollments?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 5
+  },
+  {
+    "key": "dev202_turn3",
+    "title": "Across all semesters, list the student enrollment ID and degree program ID for each enrollment.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev202_turn4",
+    "title": "Hmm, which semesters do not have any student enrolled? I want the semester names.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev203_turn2",
+    "title": "What is the average life expectancy in each of those countries?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev204_turn1",
+    "title": "Find Flight from CVO to SNA",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev204_turn2",
+    "title": "Flight from CVO to DFW",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev204_turn3",
+    "title": "Which airlines have flight from CVO?",
+    "database": "flight_2",
+    "category": "专项引用的历史问次",
+    "count": 4
+  },
+  {
+    "key": "dev206_turn1",
+    "title": "What is the player id for the youngest player?",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev206_turn2",
+    "title": "What about the oldest?",
+    "database": "wta_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev206_turn3",
+    "title": "What is their first name and country code?",
+    "database": "wta_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev209_turn2",
+    "title": "what are their names?",
+    "database": "battle_death",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev211_turn2",
+    "title": "Can you please only show those countries with a population of 80000 in the table?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev215_turn1",
+    "title": "what is the age of Joe sharp",
+    "database": "concert_singer",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev215_turn2",
+    "title": "How many US Singers?",
+    "database": "concert_singer",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev216_turn1",
+    "title": "Which models are manufactured by the maker with the name \"General Motors\"?",
+    "database": "car_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev216_turn2",
+    "title": "Among the General Motors models from the previous question, which have at least one vehicle weighing more than 3500? List distinct model codes.",
+    "database": "car_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev216_turn3",
+    "title": "Across all General Motors vehicle records, regardless of weight, return the model code and manufacturer abbreviation for the highest recorded numeric horsepower. Include any ties.",
+    "database": "car_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev217_turn2",
+    "title": "To find average grade of these students?",
+    "database": "network_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev221_turn2",
+    "title": "How many of those students own pets?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev226_turn1",
+    "title": "List the distinct destination airport codes of all United Airlines flights. Omit surrounding spaces from the codes.",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev226_turn2",
+    "title": "How many airlines have flights departing from APG?",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev228_turn1",
+    "title": "Show the names of students who have at least 2 likes.",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev228_turn2",
+    "title": "How about 1 like?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev228_turn3",
+    "title": "What are their IDs?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev229_turn1",
+    "title": "what is the dest airport of airline 1",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev229_turn2",
+    "title": "what is the country of united airlines",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev229_turn3",
+    "title": "what is the source airport of ASY",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 3
+  },
+  {
+    "key": "dev231_turn4",
+    "title": "What about the poker player with the lowest earnings?",
+    "database": "poker_player",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev235_turn1",
+    "title": "列出从 AHD 起飞的航班号",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 7
+  },
+  {
+    "key": "dev235_turn2",
+    "title": "查询 AHD 始发航班所属航司",
+    "database": "flight_2",
+    "category": "专项问次",
+    "count": 9
+  },
+  {
+    "key": "dev236_turn3",
+    "title": "What about the one with highest average attendance?",
+    "database": "concert_singer",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev238_turn1",
+    "title": "Hello!  Can you tell me how many dogs have not gone through any treatment?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev238_turn2",
+    "title": "Thank you for that!  Can you tell me how many of these dogs were abandoned?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 8
+  },
+  {
+    "key": "dev238_turn3",
+    "title": "Can you provide me with a list of all dog Ids for all of the abandoned dogs, as well as their associated treatment type code?",
+    "database": "dog_kennels",
+    "category": "专项问次",
+    "count": 10
+  },
+  {
+    "key": "dev240_turn1",
+    "title": "Find the program which most number of students are enrolled in. List both the id and the summary.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev240_turn2",
+    "title": "Which program has the most enrollment records? Return only the program ID.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev240_turn3",
+    "title": "How many students are in program 9",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev240_turn4",
+    "title": "In program ID 9, how many distinct students are enrolled in it as a Master's program?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev240_turn5",
+    "title": "Among programs with at least one enrollment, which have the fewest enrollment records? Return the program ID and degree summary, including ties.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev242_turn2",
+    "title": "Show me continent names and the number of countries they have",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev243_turn3",
+    "title": "Thanks!  Can you filter this list to show the Paragraph_Texts which have something other than \"NULL\" as the Other Details?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev245_turn1",
+    "title": "Can you tell me the total amount spent on tickets by visitors with membership level 1?",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev245_turn2",
+    "title": "Can you tell me how many visitors there are at membership level 1?",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev245_turn3",
+    "title": "How many membership levels are there?",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev245_turn4",
+    "title": "Can you show me the names of each visitor with membership level 1?",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev245_turn5",
+    "title": "I'd like to know how much was spent on tickets at each membership level, can you show me?",
+    "database": "museum_visit",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev247_turn2",
+    "title": "What are their texts?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev247_turn3",
+    "title": "What are their id numbers?",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev249_turn1",
+    "title": "What African country has the largest population?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev249_turn2",
+    "title": "And what is the population of Nigeria?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev249_turn3",
+    "title": "What Asian country has the largest population?",
+    "database": "world_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev249_turn6",
+    "title": "Can you list those countries?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev251_turn2",
+    "title": "How many of them have membership levels higher than 4?",
+    "database": "museum_visit",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev252_turn1",
+    "title": "Could you list the average ranking for each player with their first name?",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 12
+  },
+  {
+    "key": "dev252_turn2",
+    "title": "Could you add in their last names please?",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 14
+  },
+  {
+    "key": "dev252_turn3",
+    "title": "For all left-handed players with hand code L, return the first and last names in separate columns.",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev252_turn4",
+    "title": "Could you just show their last names, please?",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev252_turn5",
+    "title": "Would you also add in their rankings?",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev253_turn1",
+    "title": "Using Friend records in their recorded direction, what is the average grade of students who appear as the student listing a friend in at least one record?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev253_turn2",
+    "title": "Using that same direction, list the IDs of students who never appear as the student listing a friend.",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev253_turn3",
+    "title": "What are their grades?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev253_turn4",
+    "title": "What are their names?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev260_turn2",
+    "title": "Between the cats and dogs, how many of them are dogs?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev261_turn1",
+    "title": "Could you tell me the last names of all the students who live in the state of North Carolina?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev261_turn2",
+    "title": "What about their first names?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev261_turn3",
+    "title": "What are the last names of the students who live in North Carolina but have not registered in any degree program?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "dev261_turn4",
+    "title": "What are their first names?",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 6
+  },
+  {
+    "key": "dev266_turn1",
+    "title": "Among courses with at least one enrollment record, which course names have the fewest enrollments? Include ties.",
+    "database": "student_transcripts_tracking",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev268_turn1",
+    "title": "Show the names of all of the high schoolers.",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev268_turn2",
+    "title": "From the directed Friend records, who does Kyle list as a friend? Return the listed names.",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev268_turn3",
+    "title": "What is Kyle's ID?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev268_turn4",
+    "title": "Who has the ID 1709?",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev268_turn5",
+    "title": "For the Jordan that Kyle listed as a friend, who does Jordan list as friends other than Kyle? Return their names.",
+    "database": "network_1",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev269_turn2",
+    "title": "How many car manufacturers are in each of those countries?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev269_turn3",
+    "title": "which of those has at least 3?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev269_turn4",
+    "title": "how many do each of those have?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev269_turn6",
+    "title": "what about america?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev269_turn7",
+    "title": "what are those?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev275_turn3",
+    "title": "Can you give me the total population for each of those continents?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev275_turn4",
+    "title": "What is the average life expectancy of those continents?",
+    "database": "world_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev277_turn1",
+    "title": "Among documents with at least one recorded paragraph, list the IDs of the documents with the fewest paragraphs. Include ties.",
+    "database": "cre_Doc_Template_Mgt",
+    "category": "专项问次",
+    "count": 2
+  },
+  {
+    "key": "dev280_turn1",
+    "title": "Which countries have television channels but none of their channels airs a cartoon written by Todd Casey?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev280_turn2",
+    "title": "who directed the cartoon the rise of blue beetle  written by Michael Jelenic\t?",
+    "database": "tvshow",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev282_turn2",
+    "title": "and what about the number that have a cat as a pet?",
+    "database": "pets_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev285_turn1",
+    "title": "how many course id numbers",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev285_turn2",
+    "title": "what are the courses",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev285_turn3",
+    "title": "How many teachers are listed in the teacher table, including those without a course assignment?",
+    "database": "course_teach",
+    "category": "专项问次",
+    "count": 1
+  },
+  {
+    "key": "dev286_turn3",
+    "title": "What about from Europe?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev286_turn4",
+    "title": "How about America?",
+    "database": "car_1",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "dev288_turn2",
+    "title": "Show the names of all the battles and their Bulgarian commanders.",
+    "database": "battle_death",
+    "category": "专项引用的历史问次",
+    "count": 2
+  },
+  {
+    "key": "explicit-full",
+    "title": "明确要求保留所有对象",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "explicit-missing",
+    "title": "明确要求查询缺少关联记录的对象",
+    "database": "wta_1",
+    "category": "专项问次",
+    "count": 4
+  },
+  {
+    "key": "tennis-ambiguous",
+    "title": "球员报表中未指定排名口径",
+    "database": "wta_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "tennis-confirm",
+    "title": "确认平均排名后补列",
+    "database": "wta_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "tennis-detail",
+    "title": "按用户要求展开球员排名明细",
+    "database": "wta_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "tennis-latest",
+    "title": "为球员添加最近一次排名",
+    "database": "wta_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "tennis-no-evidence",
+    "title": "在缺少聚合依据时澄清排名口径",
+    "database": "wta_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "tennis-explicit-carry",
+    "title": "按用户指定沿用此前的平均口径",
+    "database": "wta_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "teachers-count",
+    "title": "按教师补充不同课程数",
+    "database": "course_teach",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "world-compound",
+    "title": "按洲与地区添加平均人口",
+    "database": "world_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "world-select",
+    "title": "从地区报表中只保留地区列",
+    "database": "world_1",
+    "category": "报表续问",
+    "count": 1
+  },
+  {
+    "key": "teachers-new-query",
+    "title": "从教师报表切换到课程清单",
+    "database": "course_teach",
+    "category": "报表续问",
+    "count": 1
+  }
+]

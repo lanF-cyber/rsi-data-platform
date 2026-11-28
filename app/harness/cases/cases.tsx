@@ -11,7 +11,7 @@ export type CaseView = {
   elements: {id: string; name: string; type: string; color: string; x: number; y: number; select: boolean; locked: boolean}[];
   links: {id: string; name: string; type: string; fromElementId: string; toElementId: string; points: {x: number; y: number}[]}[];
   caseInfo: {
-    number: number; questionId: string; title: string; database: string; reason: string;
+    number: number; questionId: string; title: string; database: string; reason: string; resultSummary: string;
     questions: {id: string; user: string; follow?: string}[];
     publishedReference: boolean[]; publishedInputUnchanged: boolean;
   };
@@ -24,7 +24,7 @@ const backend = "https://github.com/lanF-cyber/rsi-data-spring-boot/blob/homewor
 function Node({element}: VisualElementProps) {
   return <div className="case-node"><span>{element.state.id}</span><strong>{element.state.name}</strong></div>;
 }
-const config = {
+export const config = {
   elementConfig: {components: {step: {component: Node, minSize: {width: 178, height: 56}}}},
   linkConfig: {components: {edge: {hasArrow: true, showName: false}}},
   toolbarConfig: [],
@@ -80,11 +80,13 @@ function Runner({item}: {item: CaseView}) {
   const table = result?.turns?.at(-1) ?? result;
   return <article>
     <h2>Case {info.number} · {info.title}</h2>
-    <p><code>{info.questionId}</code> · <code>{info.database}</code></p>
+    <p>问次 <code>{info.questionId}</code> · 数据库 <code>{info.database}</code></p>
     <div className="case-layout">
-      <section><h3>用户问句与前文</h3>
-        <ol>{info.questions.map(q => <li key={q.id}>{q.user}{q.follow && <p>{q.follow}</p>}</li>)}</ol>
-        <h3>为什么会这样</h3><p>{info.reason}</p>
+      <section><h3>对话输入</h3>
+        <ol>{info.questions.map(q => <li key={q.id}>{q.id === info.questionId ? <strong>{q.user}</strong> : q.user}
+          {q.follow && <p>用户补充　{q.follow}</p>}</li>)}</ol>
+        <h3>查询差异与调整依据</h3><p>{info.reason}</p>
+        <h3>原库对照结果</h3><p>{info.resultSummary}</p>
         <p className="case-sources">
           <a href={"/cases/" + item.id + ".json"}>前端画布 JSON</a>
           <a href={backend + "core-flow/src/main/resources/flow/Cases/" + item.id + ".json"}>后端流程 JSON</a>
@@ -117,14 +119,17 @@ export default function Cases({cases}: {cases: CaseView[]}) {
   const [index, setIndex] = useState(0);
   useEffect(() => {
     const n = Number(new URLSearchParams(window.location.search).get("case"));
-    if (Number.isInteger(n) && n >= 1 && n <= cases.length) setIndex(n - 1);
-  }, [cases.length]);
-  return <main className="case-page"><nav><a href="/harness">CoSQL 实验台</a> / Case 1–10</nav>
-    <h1>十个多轮查询案例</h1>
+    const pos = cases.findIndex(c => c.caseInfo.number === n);
+    if (pos >= 0) setIndex(pos);
+  }, [cases]);
+  return <main className="case-page"><nav><a href="/harness">CoSQL 实验台</a> · <a href="/harness/studies">全部专项实验</a></nav>
+    <h1>多轮数据库查询的修复对照</h1>
+    <p>用户连续用英语查询同一数据库，系统根据当前问题和前文生成 SQL。每个编号对应对话中的一个具体问题。
+      加粗的是本轮输入，画布标出查询生成时采用的原话。运行后可查看实际 SQL，并核对返回的整张表。</p>
     <label>选择案例 <select value={index} onChange={e => {
       const next = Number(e.target.value); setIndex(next);
-      window.history.replaceState(null, "", "?case=" + (next + 1));
-    }}>{cases.map((c, i) => <option value={i} key={c.id}>Case {i + 1} · {c.caseInfo.title}</option>)}</select></label>
+      window.history.replaceState(null, "", "?case=" + cases[next].caseInfo.number);
+    }}>{cases.map((c, i) => <option value={i} key={c.id}>Case {c.caseInfo.number} · {c.caseInfo.title}</option>)}</select></label>
     <Runner key={cases[index].id} item={cases[index]} />
   </main>;
 }

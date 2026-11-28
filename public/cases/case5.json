@@ -113,7 +113,7 @@
     "number": 5,
     "questionId": "dev111_turn2",
     "database": "flight_2",
-    "title": "从抵达切换为始发",
+    "title": "统计从 Aberdeen 始发的航班",
     "questions": [
       {
         "id": "dev111_turn1",
@@ -124,11 +124,12 @@
         "user": "How many flights are there departing Aberdeen?"
       }
     ],
-    "reason": "城市沿用 Aberdeen，方向由抵达改为始发。旧查询方向正确，但始发机场码没有对齐。修正存值后，从 0 班变为 21 班。",
+    "reason": "上一问统计抵达 Aberdeen 的航班。本轮沿用城市，将航向改为始发。旧查询已切换到始发字段，但机场代码未匹配。修正代码的比较方式后，按始发地计数。",
     "publishedReference": [
       true,
       false
     ],
-    "publishedInputUnchanged": true
+    "publishedInputUnchanged": true,
+    "resultSummary": "始发航班数由 0 班变为 21 班。"
   }
 }

@@ -1,0 +1,119 @@
+{
+  "id": "study-tennis-explicit-carry",
+  "elements": [
+    {
+      "id": "previous_table",
+      "name": "读取上轮报表与行键",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "plan_followup",
+      "name": "确定操作和计算口径",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "check_table",
+      "name": "核对分组与明细记录",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "deliver",
+      "name": "返回结果表或澄清问题",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "previous_table-plan_followup",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "previous_table",
+      "toElementId": "plan_followup"
+    },
+    {
+      "id": "plan_followup-check_table",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "plan_followup",
+      "toElementId": "check_table"
+    },
+    {
+      "id": "check_table-deliver",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "check_table",
+      "toElementId": "deliver"
+    }
+  ],
+  "study": {
+    "key": "tennis-explicit-carry",
+    "database": "wta_1",
+    "title": "按用户指定沿用此前的平均口径",
+    "flow": "@training.cosql/FLOW_STUDY_TENNIS_EXPLICIT_CARRY",
+    "category": "报表续问",
+    "count": 1,
+    "questions": [
+      {
+        "id": "T1",
+        "user": "Could you list the average ranking for each player with their first name?"
+      },
+      {
+        "id": "T2",
+        "user": "Could you add in their last names please?"
+      },
+      {
+        "id": "T3",
+        "user": "For all left-handed players with hand code L, return the first and last names in separate columns."
+      },
+      {
+        "id": "T4",
+        "user": "Could you just show their last names, please?"
+      },
+      {
+        "id": "tennis-explicit-carry",
+        "user": "Add rankings using the same calculation as earlier in this conversation."
+      }
+    ],
+    "analysis": "当前用户明确要求沿用此前算法，前文指定了平均排名。流程沿用平均值，原名单保持 487 行。",
+    "previousTable": {
+      "grain": "One row per left-handed player",
+      "scope_turn": 3,
+      "keys": [
+        "player_id"
+      ],
+      "columns": [
+        "last_name"
+      ],
+      "sql": "SELECT player_id, last_name FROM players WHERE hand = 'L' ORDER BY first_name, last_name, player_id"
+    },
+    "series": [
+      "报表续问"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "study-dev86_turn4",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev86_turn4",
+    "database": "world_1",
+    "title": "How many countries is Chinese spoken in?",
+    "flow": "@training.cosql/FLOW_STUDY_DEV86_TURN4",
+    "category": "专项问次",
+    "count": 6,
+    "questions": [
+      {
+        "id": "dev86_turn1",
+        "user": "Which countries have the largest number of recorded languages? List the names of all countries tied for the most."
+      },
+      {
+        "id": "dev86_turn2",
+        "user": "How many languages are spoken in Canada?"
+      },
+      {
+        "id": "dev86_turn3",
+        "user": "What are the names of those languages?"
+      },
+      {
+        "id": "dev86_turn4",
+        "user": "How many countries is Chinese spoken in?"
+      }
+    ],
+    "series": [
+      "北美范围自然对话",
+      "历史失分题定向复测",
+      "缺项与报表范围对照"
+    ],
+    "numberedCase": null,
+    "counts": {
+      "matched": 6,
+      "different": 0,
+      "ungraded": 0
+    }
+  }
+}

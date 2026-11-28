@@ -113,18 +113,19 @@
     "number": 1,
     "questionId": "dev85_turn1",
     "database": "museum_visit",
-    "title": "会员姓名的存值",
+    "title": "按姓名查询会员等级",
     "questions": [
       {
         "id": "dev85_turn1",
         "user": "What is the membership level of Gonzalo Higuaín ?"
       }
     ],
-    "reason": "会员表中的姓名末尾有空格。旧查询只忽略大小写，漏掉了这名会员。v3 核对实际存值后查出等级 8。",
+    "reason": "会员姓名在 visitor.Name 中带有尾随空格。旧查询仅忽略大小写，未匹配到 Gonzalo Higuaín。按数据库实际存值去除首尾空格后，只返回用户所问的会员等级。",
     "publishedReference": [
       false,
       true
     ],
-    "publishedInputUnchanged": true
+    "publishedInputUnchanged": true,
+    "resultSummary": "旧查询返回空表，调整后返回等级 8。"
   }
 }

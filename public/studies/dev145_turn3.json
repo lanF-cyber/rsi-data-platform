@@ -1,0 +1,105 @@
+{
+  "id": "study-dev145_turn3",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev145_turn3",
+    "database": "car_1",
+    "title": "could you list the models from the previous two questions with no duplicates please",
+    "flow": "@training.cosql/FLOW_STUDY_DEV145_TURN3",
+    "category": "专项引用的历史问次",
+    "count": 2,
+    "questions": [
+      {
+        "id": "dev145_turn1",
+        "user": "what models are produced by the make General Motors?"
+      },
+      {
+        "id": "dev145_turn2",
+        "user": "what models have a weight greater than 3500"
+      },
+      {
+        "id": "dev145_turn3",
+        "user": "could you list the models from the previous two questions with no duplicates please"
+      }
+    ],
+    "series": [
+      "专项引用的续问版本对照"
+    ],
+    "numberedCase": null,
+    "counts": {
+      "matched": 2,
+      "different": 0,
+      "ungraded": 0
+    }
+  }
+}

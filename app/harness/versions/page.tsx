@@ -32,10 +32,10 @@ export default async function Page() {
   const batch = pack.summary.同题整段重跑;
   const published = pack.summary.发布参考敏感性;
   return <main className="rr">
-    <nav><Link href="/harness">RSI Data Platform · CoSQL 实验台</Link> · <Link href="/harness/cases">Case 1–10</Link></nav>
-    <h1>历代 Harness 的修复记录</h1>
+    <nav><Link href="/harness">CoSQL 实验台</Link> · <Link href="/harness/cases">编号案例</Link> · <Link href="/harness/studies">全部专项实验</Link></nav>
+    <h1>旧版与 v3 的逐题对照</h1>
     <p>{batch.对话数} 段连续对话，同一批 {batch.目标.题数} 个目标问次，旧版通过 {batch.目标.旧版对} 个，v3 通过 {batch.目标.新版对} 个。
-      其中 {batch.目标.错转对} 个从错到对。另有 1 个在固定错误前文时通过人工选择来源轮修回。</p>
+      其中 {batch.目标.错转对} 个由失分变为通过。另有 1 问在固定错误前文的实验中，通过指定引用范围恢复了完整结果。</p>
     <p>{published.发布输入相同} 道修复的完整用户输入与 CoSQL 发布版相同，其中 {published.发布参考仍错转对} 道在两套参考下均为错转对。</p>
     <RunDialogue />
     <h2>{pack.cases.length} 道同输入修复</h2>
@@ -52,7 +52,7 @@ export default async function Page() {
       </div>
     </details>)}
     <h2>此前 RSI 对照中的失分与回退</h2>
-    <p>后续 Python 缺项实验已修回 dev252 的前两问，均从 20,662 人收回到 2,775 人。
+    <p>后续缺项实验将 dev252 前两问的范围从全部 20,662 名球员修正为有排名记录的 2,775 名球员。
       表中的 dev106_turn2、dev238_turn2、dev238_turn3 在后续实跑中失分。</p>
     <table><thead><tr><th>问次</th><th>结果</th><th>本轮原句</th><th>期望 / 新版行数</th></tr></thead>
       <tbody>{pack.failed.map(c => <tr key={c["题号"]}><td><code>{c["题号"]}</code></td><td>{c["判定"]}</td>

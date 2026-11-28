@@ -122,7 +122,7 @@
     "number": 10,
     "questionId": "dev86_turn6",
     "database": "world_1",
-    "title": "“这些国家”指哪份名单",
+    "title": "确定官方语言查询引用的国家范围",
     "questions": [
       {
         "id": "dev86_turn1",
@@ -149,11 +149,12 @@
         "user": "What are the official languages of these countries?"
       }
     ],
-    "reason": "固定第 5 轮误列三国的前文，完整历史加提醒只查出 4 行。把 these countries 接回第 5 轮原问的北美集合，只交付 official languages，得到 35 条国家与官方语言的对应记录。",
+    "reason": "第 5 轮问北美有哪些国家，已有答案只列出加拿大、哥斯达黎加和美国。固定这份前文后，直接沿用三国只能查到 4 条记录。将 these countries 指向第 5 轮所问的北美集合，以 official languages 限定输出列，再在原库查询。",
     "publishedReference": [
       false,
       true
     ],
-    "publishedInputUnchanged": false
+    "publishedInputUnchanged": false,
+    "resultSummary": "三国范围得到 4 行，北美范围得到 35 行。同一语言在不同国家分别计一行。"
   }
 }

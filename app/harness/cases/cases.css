@@ -21,3 +21,7 @@
 .case-result table { margin-top: .5rem; border-collapse: collapse; }
 .case-result th, .case-result td { padding: .25rem .75rem; text-align: left; border-bottom: 1px solid #ccd8d1; }
 @media (max-width: 1090px) { .case-layout { grid-template-columns: minmax(0, 1fr); } }
+.case-page select { max-width: 100%; }
+.case-controls label { min-width: 0; max-width: 100%; }
+.case-page input[type=search] { padding: .35rem .6rem; border: 1px solid #94aeaa; border-radius: .3rem; }
+.study-table { overflow-x: auto; }

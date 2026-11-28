@@ -1,0 +1,114 @@
+{
+  "id": "study-world-select",
+  "elements": [
+    {
+      "id": "previous_table",
+      "name": "读取上轮报表与行键",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "plan_followup",
+      "name": "确定操作和计算口径",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "check_table",
+      "name": "核对分组与明细记录",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "deliver",
+      "name": "返回结果表或澄清问题",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "previous_table-plan_followup",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "previous_table",
+      "toElementId": "plan_followup"
+    },
+    {
+      "id": "plan_followup-check_table",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "plan_followup",
+      "toElementId": "check_table"
+    },
+    {
+      "id": "check_table-deliver",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "check_table",
+      "toElementId": "deliver"
+    }
+  ],
+  "study": {
+    "key": "world-select",
+    "database": "world_1",
+    "title": "从地区报表中只保留地区列",
+    "flow": "@training.cosql/FLOW_STUDY_WORLD_SELECT",
+    "category": "报表续问",
+    "count": 1,
+    "questions": [
+      {
+        "id": "T1",
+        "user": "Show each continent and region, with the number of countries in that group."
+      },
+      {
+        "id": "world-compound",
+        "user": "Add the average population per country for each continent and region already in the table."
+      },
+      {
+        "id": "world-select",
+        "user": "Just show the region column."
+      }
+    ],
+    "analysis": "用户只要求显示地区。沿用上一张报表的 25 行及其顺序，投影地区这一列。",
+    "previousTable": {
+      "grain": "One row per continent and region",
+      "scope_turn": 1,
+      "keys": [
+        "continent",
+        "region"
+      ],
+      "columns": [
+        "continent",
+        "region",
+        "countries"
+      ],
+      "sql": "SELECT Continent AS continent, Region AS region, COUNT(*) AS countries FROM country GROUP BY Continent, Region ORDER BY Continent, Region"
+    },
+    "series": [
+      "报表续问"
+    ]
+  }
+}

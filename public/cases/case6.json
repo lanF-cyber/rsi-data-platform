@@ -113,7 +113,7 @@
     "number": 6,
     "questionId": "dev137_turn3",
     "database": "flight_2",
-    "title": "航司编号与目的地",
+    "title": "统计飞往 ASY 的指定航司",
     "questions": [
       {
         "id": "dev137_turn1",
@@ -128,11 +128,12 @@
         "user": "How many airlines with airline id 1 go to the destination airport ASY?"
       }
     ],
-    "reason": "用户已给出航司编号 1 和目的地 ASY。精确匹配代码得到 0，核实代码写法后得到 1。此库只有一个匹配，单凭这个数无法区分数航班与数航司。",
+    "reason": "题目给定航司编号 1 和目的地 ASY。旧查询按完整字符串匹配目的地代码，得到 0。修正查询处理代码两端的空格，并按航司编号去重。原库只有一条匹配航班，单看数值无法区分航班数与航司数。",
     "publishedReference": [
       false,
       true
     ],
-    "publishedInputUnchanged": true
+    "publishedInputUnchanged": true,
+    "resultSummary": "符合条件的航司由 0 家变为 1 家。"
   }
 }

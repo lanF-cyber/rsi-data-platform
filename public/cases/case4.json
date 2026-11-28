@@ -113,7 +113,7 @@
     "number": 4,
     "questionId": "dev38_turn2",
     "database": "flight_2",
-    "title": "“其他城市”排除哪里",
+    "title": "列出联合航空的其他目的地城市",
     "questions": [
       {
         "id": "dev38_turn1",
@@ -124,11 +124,12 @@
         "user": "What other cities does United Airlines go to?"
       }
     ],
-    "reason": "“其他”指上一问的 Aberdeen。旧查询已排除它，但机场连接失败，交了空表。修正连接键后，联合航空还有 53 个目的地城市。",
+    "reason": "other cities 指上一问的 Aberdeen 以外的城市。旧查询已排除 Aberdeen，但没有匹配上航班表和机场表的代码。修正两表的关联条件后，按城市去重。",
     "publishedReference": [
       true,
       false
     ],
-    "publishedInputUnchanged": true
+    "publishedInputUnchanged": true,
+    "resultSummary": "旧查询返回空表，调整后列出 53 座城市。"
   }
 }

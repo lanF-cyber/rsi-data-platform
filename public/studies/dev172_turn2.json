@@ -1,0 +1,104 @@
+{
+  "id": "study-dev172_turn2",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev172_turn2",
+    "database": "student_transcripts_tracking",
+    "title": "What are their first and last names?",
+    "flow": "@training.cosql/FLOW_STUDY_DEV172_TURN2",
+    "category": "专项问次",
+    "count": 8,
+    "questions": [
+      {
+        "id": "dev172_turn1",
+        "user": "how many students live in North Carolina?"
+      },
+      {
+        "id": "dev172_turn2",
+        "user": "What are their first and last names?"
+      }
+    ],
+    "series": [
+      "RSI 连续对话",
+      "专项引用的存值历史对照",
+      "专项引用的查值工具对照",
+      "专项引用的续问版本对照"
+    ],
+    "numberedCase": null,
+    "counts": {
+      "matched": 6,
+      "different": 2,
+      "ungraded": 0
+    }
+  }
+}

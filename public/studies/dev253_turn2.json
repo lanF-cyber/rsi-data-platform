@@ -1,0 +1,101 @@
+{
+  "id": "study-dev253_turn2",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev253_turn2",
+    "database": "network_1",
+    "title": "Using that same direction, list the IDs of students who never appear as the student listing a friend.",
+    "flow": "@training.cosql/FLOW_STUDY_DEV253_TURN2",
+    "category": "专项问次",
+    "count": 1,
+    "questions": [
+      {
+        "id": "dev253_turn1",
+        "user": "Using Friend records in their recorded direction, what is the average grade of students who appear as the student listing a friend in at least one record?"
+      },
+      {
+        "id": "dev253_turn2",
+        "user": "Using that same direction, list the IDs of students who never appear as the student listing a friend."
+      }
+    ],
+    "series": [
+      "历史失分题定向复测"
+    ],
+    "numberedCase": null,
+    "counts": {
+      "matched": 1,
+      "different": 0,
+      "ungraded": 0
+    }
+  }
+}

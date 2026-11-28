@@ -113,18 +113,19 @@
     "number": 7,
     "questionId": "dev235_turn1",
     "database": "flight_2",
-    "title": "AHD 的始发航班号",
+    "title": "列出从 AHD 起飞的航班号",
     "questions": [
       {
         "id": "dev235_turn1",
         "user": "Can you list all the flight numbers that have a source airport value of AHD?"
       }
     ],
-    "reason": "始发地 AHD 在原库带空格。旧版交了空表。按存值筛选后查出 10 个航班号，为下一问确定名单。",
+    "reason": "始发地字段存放的是带空格的 AHD。修正查询用去除首尾空格的始发地匹配 AHD，按本轮要求返回航班号。这组航班也是下一问的查询范围。",
     "publishedReference": [
       true,
       false
     ],
-    "publishedInputUnchanged": true
+    "publishedInputUnchanged": true,
+    "resultSummary": "旧查询返回空表，调整后列出 10 个航班号。"
   }
 }

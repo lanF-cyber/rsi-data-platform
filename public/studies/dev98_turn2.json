@@ -1,0 +1,102 @@
+{
+  "id": "study-dev98_turn2",
+  "elements": [
+    {
+      "id": "read_context",
+      "name": "读取对应轮次及前文",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "id": "recorded_action",
+      "name": "读取实际提交的动作",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 35
+    },
+    {
+      "id": "original_database",
+      "name": "在原始 SQLite 库执行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 145
+    },
+    {
+      "id": "compare",
+      "name": "核对查询表与参考表",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 455,
+      "y": 145
+    }
+  ],
+  "links": [
+    {
+      "id": "read_context-recorded_action",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "read_context",
+      "toElementId": "recorded_action"
+    },
+    {
+      "id": "recorded_action-original_database",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "recorded_action",
+      "toElementId": "original_database"
+    },
+    {
+      "id": "original_database-compare",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "original_database",
+      "toElementId": "compare"
+    }
+  ],
+  "study": {
+    "key": "dev98_turn2",
+    "database": "singer",
+    "title": "保留两名歌手各自的国籍记录",
+    "flow": "@training.cosql/FLOW_STUDY_DEV98_TURN2",
+    "category": "专项问次",
+    "count": 4,
+    "questions": [
+      {
+        "id": "dev98_turn1",
+        "user": "What are the names of the singers who were born in either 1948 or 1949?"
+      },
+      {
+        "id": "dev98_turn2",
+        "user": "What is their citizenship?"
+      }
+    ],
+    "series": [
+      "RSI 连续对话",
+      "专项引用的续问版本对照"
+    ],
+    "numberedCase": 9,
+    "counts": {
+      "matched": 2,
+      "different": 2,
+      "ungraded": 0
+    }
+  }
+}

@@ -113,7 +113,7 @@
     "number": 2,
     "questionId": "dev92_turn2",
     "database": "flight_2",
-    "title": "省略的主语是机场",
+    "title": "统计有始发航班的机场",
     "questions": [
       {
         "id": "dev92_turn1",
@@ -124,11 +124,12 @@
         "user": "How many have departing flights?"
       }
     ],
-    "reason": "上一问数机场，本轮省略了主语。两版都找对了对象，旧查询连接机场码时漏掉空格。对齐存值后，应计 100 个有始发航班的机场。",
+    "reason": "首轮查询机场总数，续问省略了主语。两版都以机场为计数对象。旧查询直接关联机场代码，遗漏了带空格的始发代码。对齐两个字段后，统计至少有一班航班从当地起飞的机场。",
     "publishedReference": [
       false,
       true
     ],
-    "publishedInputUnchanged": true
+    "publishedInputUnchanged": true,
+    "resultSummary": "机场数由 0 个变为 100 个。"
   }
 }
