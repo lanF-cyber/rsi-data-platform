@@ -32,3 +32,5 @@ cd rsi-data-spring-boot
 | 版本对照 | 运行旧版或 v3 的整段对话，按题展开历史修复、预期以及失败项。[运行面板](app/harness/versions/run-dialogue.tsx) · [逐题页面](app/harness/versions/page.tsx) |
 
 前端基于课程 `dev_main`，两个 API 前缀通过 Next 转发到同一 Spring 服务。画布使用课程发布的视觉框架版本。[前端基线](https://github.com/ymxiong/rsi-data-platform/tree/29ecb6c0b3abe32a5df2a649b22085377c86fce7) · [visual-core 源码版本](https://github.com/ymxiong/rsi-data-visual/tree/b80f121c3752f5cb2b566983f0ba664c57c9d13c) · [请求转发](next.config.ts)
+
+准备完成后，可在前端根目录执行 `node node_modules/typescript/bin/tsc -p tsconfig.harness.json` 检查三个作业页面的类型，执行 `node node_modules/next/dist/bin/next build` 构建生产包。
