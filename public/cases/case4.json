@@ -1,0 +1,134 @@
+{
+  "id": "case4",
+  "elements": [
+    {
+      "id": "catalog",
+      "name": "巡检 flight_2",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": "generate",
+      "name": "按本轮问意生成 SQL",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 105
+    },
+    {
+      "id": "lookup_value",
+      "name": "核对机场关联键",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 211
+    },
+    {
+      "id": "submit",
+      "name": "列出其余城市",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 211
+    },
+    {
+      "id": "learn",
+      "name": "保存已核实的存值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 20
+    },
+    {
+      "id": "requested",
+      "name": "指定本轮输出",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 233,
+      "y": 18
+    }
+  ],
+  "links": [
+    {
+      "id": "catalog-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "catalog",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-lookup_value",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "lookup_value"
+    },
+    {
+      "id": "generate-submit",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "submit"
+    },
+    {
+      "id": "submit-learn",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "submit",
+      "toElementId": "learn"
+    },
+    {
+      "id": "requested-generate",
+      "name": "other cities",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "requested",
+      "toElementId": "generate"
+    }
+  ],
+  "caseInfo": {
+    "number": 4,
+    "questionId": "dev38_turn2",
+    "database": "flight_2",
+    "title": "“其他城市”排除哪里",
+    "questions": [
+      {
+        "id": "dev38_turn1",
+        "user": "How many United Airlines flights go to the city called Aberdeen?"
+      },
+      {
+        "id": "dev38_turn2",
+        "user": "What other cities does United Airlines go to?"
+      }
+    ],
+    "reason": "“其他”指上一问的 Aberdeen。旧查询已排除它，但机场连接失败，交了空表。修正连接键后，联合航空还有 53 个目的地城市。",
+    "publishedReference": [
+      true,
+      false
+    ],
+    "publishedInputUnchanged": true
+  }
+}

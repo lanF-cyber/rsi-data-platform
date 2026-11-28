@@ -1,6 +1,10 @@
 # RSI 数据平台前端 · CoSQL 多轮查询
 
-陈嘉龙，第四周 4.2。用这三个页面可以检查同一句续问怎样因引用不同前文而查出不同的表，也可以将旧版与 v3 的交付放在一起核对。[个人后端](https://github.com/lanF-cyber/rsi-data-spring-boot) · [研究报告与 14 道逐题对照](https://github.com/lanF-cyber/data-agent-research/tree/main/weeks/week-04/reference-resolution)
+陈嘉龙，第四周 4.2。同一句“这些国家的官方语言是什么”，沿用上次展示的三国会查出 4 行，回到上轮所问的北美集合则得到 35 行。页面保留这两种选择的连线和原库结果。[个人后端](https://github.com/lanF-cyber/rsi-data-spring-boot) · [研究报告与 14 道逐题对照](https://github.com/lanF-cyber/data-agent-research/tree/main/weeks/week-04/reference-resolution)
+
+## Case 1–10 验收
+
+十道题各有一份课程画布 JSON，包含提问所需的前文、节点和标注原话的连线。按下文启动后打开 [Case 1–10](http://127.0.0.1:3000/harness/cases)，选择编号并点击“运行 Case”。右侧画布提交给对应的 Spring 流程，页面显示本次运行号、SQL、行数和整表判定。默认用原库复跑，配置后端模型密钥后也可现场生成。[十份前端画布](public/cases) · [逐题结果、原因与后端流程](https://github.com/lanF-cyber/rsi-data-spring-boot/blob/homework/harness/cases.md)
 
 ## 启动
 
@@ -13,7 +17,7 @@ cd rsi-data-spring-boot
 ./scripts/start.ps1
 ~~~
 
-准备脚本会识别已有个人前端，缺少时自动克隆，按课程版本构建 `@horsecoder/visual-core`，并构建课程后端。服务启动后打开[实验台](http://127.0.0.1:3000/harness)。停止本次启动的服务用 `./scripts/start.ps1 -Stop`。[模型密钥设置、端口与日志](https://github.com/lanF-cyber/rsi-data-spring-boot#启动完整平台)
+准备脚本会识别已有个人前端，缺少时自动克隆，按课程版本构建 `@horsecoder/visual-core`，并构建课程后端。停止本次启动的服务用 `./scripts/start.ps1 -Stop`。[模型密钥设置、端口与日志](https://github.com/lanF-cyber/rsi-data-spring-boot#启动完整平台)
 
 ## 从两道题看画布
 
@@ -27,10 +31,11 @@ cd rsi-data-spring-boot
 
 | 入口 | 实现 |
 | --- | --- |
+| 十个编号案例 | 课程画布加载独立的 Case JSON，运行时读取当前画布，向同一编号的 Spring 流程提交节点和连线。[页面](app/harness/cases/cases.tsx) · [案例 JSON](public/cases) |
 | 课程首页与存值画布 | 首页保留课程入口，`/harness` 使用课程视觉组件展示节点和连线。[画布](app/harness/page.tsx) · [工作流](app/harness/workflow.json) |
 | 人工选源 | 选问句、上轮交付、引用方式、原话片段和目标字段，提交 `@training.cosql/FLOW_HARNESS` 并轮询同一运行号。[交互](app/harness/scope/canvas.tsx) · [Spring 请求](app/harness/scope/flow.ts) |
 | 版本对照 | 运行旧版或 v3 的整段对话，按题展开历史修复、预期以及失败项。[运行面板](app/harness/versions/run-dialogue.tsx) · [逐题页面](app/harness/versions/page.tsx) |
 
 前端基于课程 `dev_main`，两个 API 前缀通过 Next 转发到同一 Spring 服务。画布使用课程发布的视觉框架版本。[前端基线](https://github.com/ymxiong/rsi-data-platform/tree/29ecb6c0b3abe32a5df2a649b22085377c86fce7) · [visual-core 源码版本](https://github.com/ymxiong/rsi-data-visual/tree/b80f121c3752f5cb2b566983f0ba664c57c9d13c) · [请求转发](next.config.ts)
 
-准备完成后，可在前端根目录执行 `node node_modules/typescript/bin/tsc -p tsconfig.harness.json` 检查三个作业页面的类型，执行 `node node_modules/next/dist/bin/next build` 构建生产包。
+准备完成后，可在前端根目录执行 `node node_modules/typescript/bin/tsc -p tsconfig.harness.json` 检查四个作业页面的类型，执行 `node node_modules/next/dist/bin/next build` 构建生产包。

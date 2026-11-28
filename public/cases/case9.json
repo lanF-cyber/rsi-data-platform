@@ -1,0 +1,153 @@
+{
+  "id": "case9",
+  "elements": [
+    {
+      "id": "catalog",
+      "name": "巡检 singer",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": "generate",
+      "name": "按本轮问意生成 SQL",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 105
+    },
+    {
+      "id": "lookup_value",
+      "name": "核对库内字段值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 211
+    },
+    {
+      "id": "submit",
+      "name": "只输出国籍",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 211
+    },
+    {
+      "id": "learn",
+      "name": "保存已核实的存值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 20
+    },
+    {
+      "id": "requested",
+      "name": "指定本轮输出",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 233,
+      "y": 18
+    },
+    {
+      "id": "per_entity",
+      "name": "每名歌手各占一行",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 113
+    }
+  ],
+  "links": [
+    {
+      "id": "catalog-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "catalog",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-lookup_value",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "lookup_value"
+    },
+    {
+      "id": "generate-submit",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "submit"
+    },
+    {
+      "id": "submit-learn",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "submit",
+      "toElementId": "learn"
+    },
+    {
+      "id": "requested-generate",
+      "name": "citizenship",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "requested",
+      "toElementId": "generate"
+    },
+    {
+      "id": "per_entity-generate",
+      "name": "their",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "per_entity",
+      "toElementId": "generate"
+    }
+  ],
+  "caseInfo": {
+    "number": 9,
+    "questionId": "dev98_turn2",
+    "database": "singer",
+    "title": "只交付两名歌手的国籍",
+    "questions": [
+      {
+        "id": "dev98_turn1",
+        "user": "What are the names of the singers who were born in either 1948 or 1949?"
+      },
+      {
+        "id": "dev98_turn2",
+        "user": "What is their citizenship?"
+      }
+    ],
+    "reason": "两版都找对两名歌手。旧版又交了姓名。本轮只问国籍。正确表有一列、两行，两人都是美国国籍，因此重复行要保留。",
+    "publishedReference": [
+      false,
+      true
+    ],
+    "publishedInputUnchanged": true
+  }
+}

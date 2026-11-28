@@ -1,0 +1,130 @@
+{
+  "id": "case1",
+  "elements": [
+    {
+      "id": "catalog",
+      "name": "巡检 museum_visit",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": "generate",
+      "name": "按本轮问意生成 SQL",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 105
+    },
+    {
+      "id": "lookup_value",
+      "name": "核对姓名写法",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 211
+    },
+    {
+      "id": "submit",
+      "name": "显示会员等级",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 211
+    },
+    {
+      "id": "learn",
+      "name": "保存已核实的存值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 20
+    },
+    {
+      "id": "requested",
+      "name": "指定本轮输出",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 233,
+      "y": 18
+    }
+  ],
+  "links": [
+    {
+      "id": "catalog-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "catalog",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-lookup_value",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "lookup_value"
+    },
+    {
+      "id": "generate-submit",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "submit"
+    },
+    {
+      "id": "submit-learn",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "submit",
+      "toElementId": "learn"
+    },
+    {
+      "id": "requested-generate",
+      "name": "membership level",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "requested",
+      "toElementId": "generate"
+    }
+  ],
+  "caseInfo": {
+    "number": 1,
+    "questionId": "dev85_turn1",
+    "database": "museum_visit",
+    "title": "会员姓名的存值",
+    "questions": [
+      {
+        "id": "dev85_turn1",
+        "user": "What is the membership level of Gonzalo Higuaín ?"
+      }
+    ],
+    "reason": "会员表中的姓名末尾有空格。旧查询只忽略大小写，漏掉了这名会员。v3 核对实际存值后查出等级 8。",
+    "publishedReference": [
+      false,
+      true
+    ],
+    "publishedInputUnchanged": true
+  }
+}

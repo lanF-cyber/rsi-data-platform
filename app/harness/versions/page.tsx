@@ -32,7 +32,7 @@ export default async function Page() {
   const batch = pack.summary.同题整段重跑;
   const published = pack.summary.发布参考敏感性;
   return <main className="rr">
-    <nav><Link href="/harness">RSI Data Platform · CoSQL 实验台</Link></nav>
+    <nav><Link href="/harness">RSI Data Platform · CoSQL 实验台</Link> · <Link href="/harness/cases">Case 1–10</Link></nav>
     <h1>历代 Harness 的修复记录</h1>
     <p>{batch.对话数} 段连续对话，同一批 {batch.目标.题数} 个目标问次，旧版通过 {batch.目标.旧版对} 个，v3 通过 {batch.目标.新版对} 个。
       其中 {batch.目标.错转对} 个从错到对。另有 1 个在固定错误前文时通过人工选择来源轮修回。</p>

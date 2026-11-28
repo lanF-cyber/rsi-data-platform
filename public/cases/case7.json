@@ -1,0 +1,130 @@
+{
+  "id": "case7",
+  "elements": [
+    {
+      "id": "catalog",
+      "name": "巡检 flight_2",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": "generate",
+      "name": "按本轮问意生成 SQL",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 105
+    },
+    {
+      "id": "lookup_value",
+      "name": "核对 AHD 的存值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 211
+    },
+    {
+      "id": "submit",
+      "name": "列出航班号",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 211
+    },
+    {
+      "id": "learn",
+      "name": "保存已核实的存值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 20
+    },
+    {
+      "id": "requested",
+      "name": "指定本轮输出",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 233,
+      "y": 18
+    }
+  ],
+  "links": [
+    {
+      "id": "catalog-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "catalog",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-lookup_value",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "lookup_value"
+    },
+    {
+      "id": "generate-submit",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "submit"
+    },
+    {
+      "id": "submit-learn",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "submit",
+      "toElementId": "learn"
+    },
+    {
+      "id": "requested-generate",
+      "name": "the flight numbers",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "requested",
+      "toElementId": "generate"
+    }
+  ],
+  "caseInfo": {
+    "number": 7,
+    "questionId": "dev235_turn1",
+    "database": "flight_2",
+    "title": "AHD 的始发航班号",
+    "questions": [
+      {
+        "id": "dev235_turn1",
+        "user": "Can you list all the flight numbers that have a source airport value of AHD?"
+      }
+    ],
+    "reason": "始发地 AHD 在原库带空格。旧版交了空表。按存值筛选后查出 10 个航班号，为下一问确定名单。",
+    "publishedReference": [
+      true,
+      false
+    ],
+    "publishedInputUnchanged": true
+  }
+}

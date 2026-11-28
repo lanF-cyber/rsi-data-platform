@@ -294,6 +294,7 @@ export default function HarnessPage() {
       <header className="h-top">
         <b>RSI Data Platform</b>
         <span> / </span>CoSQL 实验台 <code>rsi-data-platform</code>
+        <a href="/harness/cases">Case 1–10</a>
         <a href="/harness/scope">多轮查询范围实验</a>
         <a href="/harness/versions">历代修复记录</a>
       </header>

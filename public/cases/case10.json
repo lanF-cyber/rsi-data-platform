@@ -1,0 +1,159 @@
+{
+  "id": "case10",
+  "elements": [
+    {
+      "id": "catalog",
+      "name": "巡检 world_1",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 20,
+      "y": 18
+    },
+    {
+      "id": "generate",
+      "name": "按本轮问意生成 SQL",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 235,
+      "y": 105
+    },
+    {
+      "id": "lookup_value",
+      "name": "核对库内字段值",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 22,
+      "y": 211
+    },
+    {
+      "id": "submit",
+      "name": "只输出官方语言",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 211
+    },
+    {
+      "id": "t5_set",
+      "name": "引用 T5 原问的集合",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 233,
+      "y": 18
+    },
+    {
+      "id": "requested",
+      "name": "指定本轮交付字段",
+      "type": "step",
+      "color": "#347766",
+      "select": false,
+      "locked": false,
+      "x": 445,
+      "y": 18
+    }
+  ],
+  "links": [
+    {
+      "id": "catalog-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "catalog",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-lookup_value",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "lookup_value"
+    },
+    {
+      "id": "lookup_value-generate",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "lookup_value",
+      "toElementId": "generate"
+    },
+    {
+      "id": "generate-submit",
+      "name": "",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "generate",
+      "toElementId": "submit"
+    },
+    {
+      "id": "t5_set-generate",
+      "name": "these countries",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "t5_set",
+      "toElementId": "generate"
+    },
+    {
+      "id": "requested-generate",
+      "name": "official languages",
+      "type": "edge",
+      "color": "#447a70",
+      "points": [],
+      "fromElementId": "requested",
+      "toElementId": "generate"
+    }
+  ],
+  "caseInfo": {
+    "number": 10,
+    "questionId": "dev86_turn6",
+    "database": "world_1",
+    "title": "“这些国家”指哪份名单",
+    "questions": [
+      {
+        "id": "dev86_turn1",
+        "user": "Which countries have the largest number of recorded languages? List the names of all countries tied for the most."
+      },
+      {
+        "id": "dev86_turn2",
+        "user": "How many languages are spoken in Canada?"
+      },
+      {
+        "id": "dev86_turn3",
+        "user": "What are the names of those languages?"
+      },
+      {
+        "id": "dev86_turn4",
+        "user": "How many countries is Chinese spoken in?"
+      },
+      {
+        "id": "dev86_turn5",
+        "user": "Which countries are in North America?"
+      },
+      {
+        "id": "dev86_turn6",
+        "user": "What are the official languages of these countries?"
+      }
+    ],
+    "reason": "固定第 5 轮误列三国的前文，完整历史加提醒只查出 4 行。把 these countries 接回第 5 轮原问的北美集合，只交付 official languages，得到 35 条国家与官方语言的对应记录。",
+    "publishedReference": [
+      false,
+      true
+    ],
+    "publishedInputUnchanged": false
+  }
+}
