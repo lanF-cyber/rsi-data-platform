@@ -11,7 +11,21 @@
 .case-page ol { list-style: decimal; padding-left: 1.3rem; }
 .case-page li + li { margin-top: .35rem; }
 .case-diagram { width: 100%; height: 325px; overflow: auto; position: relative; }
-.case-diagram > div { min-width: 640px; }
+.case-diagram > div { min-width: 640px; min-height: 0; height: 100%; }
+/* Dock the course zoom controls below the nodes at the initial scale. */
+.case-diagram > div > div:has(> #zoomIn) {
+  top: auto;
+  bottom: 6px;
+  left: 8px;
+  width: auto;
+  height: 32px;
+  margin: 0;
+  padding: 0 3px;
+  flex-direction: row;
+  border-radius: 5px;
+  background: white;
+}
+.case-diagram :is(#zoomIn, #zoomOut) { width: 36px; }
 .case-node { width: 178px; height: 56px; display: grid; align-content: center; padding: 0 10px; background: #eef5f1; color: #1d3e39; border: 1px solid #96b6a7; border-radius: 5px; }
 .case-node span { font: .75rem ui-monospace, monospace; }
 .case-node strong { font-size: .9rem; }
